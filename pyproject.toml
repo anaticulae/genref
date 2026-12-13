@@ -58,9 +58,9 @@ content-type = "text/markdown"
 
 [project.optional-dependencies]
 dev = [
-    "utilotest==1.1.1",
+    "utilotest==1.2.0",
     "gennex==1.1.0",
-    "hoverpower==1.7.0",
+    "hoverpower==1.8.1",
 ]
 
 [project.urls]
